@@ -1,0 +1,169 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: arial, sans-serif;
+}
+.navbar
+{
+    margin: 5px;
+    display: flex;
+    padding: 20px 30px;
+    align-items: center;
+    
+}
+.logo
+{  
+    color: #5BAEFF;
+    font-weight: bolder;
+    font-size: 30px;
+    font-weight: 900;
+    margin-left: 100px;
+}
+.links
+{
+    
+    gap: 30px;
+    margin-left: 1100px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.links a
+{
+     align-items: center;
+     text-decoration: none;
+     color: #131B2D;
+     font-size: 18px;
+}
+.links a:hover
+{
+       color: #5BAEFF;
+}
+.home {
+    background-color: #EBF7FE;
+    height: 1000px;
+    display: flex;               
+    align-items: center;         
+    justify-content: space-between;
+    padding: 0 150px;
+}
+
+
+.home-text {
+    max-width: 800px;
+  
+}
+
+.heading {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.home p {
+    font-size: 16px;
+    margin-top: 15px;
+    opacity: 0.5;
+}
+
+button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    background-color: #5BAEFF;
+    color: white;
+    font-weight: bold;
+}
+
+
+.home-img img {
+    height: 700px;
+    width: auto;
+    margin-right: 150px;
+}
+
+
+.core-section {
+  padding: 80px 40px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.core-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 60px;
+  color: #0f172a;
+}
+
+.card-wrapper {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  width: 320px;
+  padding: 40px 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 40px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.card p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.6;
+}
+.about
+{
+   background-color: #2563eb;
+   height: 250px;
+   color: white;
+}
+.about h2
+{
+    text-align: center;
+    padding-top: 50px;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+.about p
+{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.about-btn
+{
+    margin-left: 800px;
+    background-color: white;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+
